@@ -1,8 +1,0 @@
-[gd_scene format=3 uid="uid://w24jadwnk4k7"]
-
-[ext_resource type="Texture2D" uid="uid://ba1r8258ddf4p" path="res://babysprite.png" id="1_uvbf0"]
-
-[node name="Orphan" type="Node2D" unique_id=779628468]
-
-[node name="Babysprite" type="Sprite2D" parent="." unique_id=623752492]
-texture = ExtResource("1_uvbf0")

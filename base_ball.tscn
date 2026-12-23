@@ -1,8 +1,0 @@
-[gd_scene format=3 uid="uid://dguhqo2ntxax5"]
-
-[ext_resource type="Texture2D" uid="uid://uyrjevyhpyr3" path="res://BaseBall.png" id="1_vlsk3"]
-
-[node name="BaseBall" type="Node2D" unique_id=1238943655]
-
-[node name="BaseBall" type="Sprite2D" parent="." unique_id=1481597184]
-texture = ExtResource("1_vlsk3")
