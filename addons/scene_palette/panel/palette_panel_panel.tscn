@@ -1,0 +1,109 @@
+[gd_scene format=3 uid="uid://0eexlnjpyu5m"]
+
+[ext_resource type="Script" uid="uid://c701pspcdfgx7" path="res://addons/scene_palette/panel/palette_panel_panel.gd" id="1_rvqu3"]
+[ext_resource type="Texture2D" uid="uid://d043oj1n4lven" path="res://icon.svg" id="2_11re1"]
+[ext_resource type="Texture2D" uid="uid://dnkf3edhpmbb0" path="res://addons/scene_palette/button/add_button.png" id="3_cacj5"]
+[ext_resource type="Script" uid="uid://bn53pkcpoj125" path="res://addons/scene_palette/panel/items.gd" id="4_w5rgh"]
+[ext_resource type="Script" uid="uid://bvdx8d7ykujhy" path="res://addons/scene_palette/panel/dragger.gd" id="5_bx1aq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bx1aq"]
+content_margin_left = 0.0
+content_margin_top = 0.0
+content_margin_right = 0.0
+content_margin_bottom = 0.0
+draw_center = false
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+corner_radius_top_left = 3
+corner_radius_top_right = 3
+corner_radius_bottom_right = 3
+corner_radius_bottom_left = 3
+corner_detail = 5
+
+[node name="PalettePanelPanel" type="FoldableContainer" unique_id=912545079]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 366.54
+grow_horizontal = 2
+size_flags_horizontal = 3
+title = "Name"
+script = ExtResource("1_rvqu3")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1125655042]
+layout_mode = 2
+size_flags_vertical = 17
+
+[node name="Toolbar" type="HBoxContainer" parent="VBoxContainer" unique_id=1068240829]
+layout_mode = 2
+
+[node name="EditButton" type="Button" parent="VBoxContainer/Toolbar" unique_id=102533930]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Edit"
+
+[node name="Move" type="VBoxContainer" parent="VBoxContainer/Toolbar" unique_id=1555319282]
+custom_minimum_size = Vector2(36, 36)
+custom_maximum_size = Vector2(-1, 36)
+layout_mode = 2
+theme_override_constants/separation = 2
+
+[node name="Up" type="Button" parent="VBoxContainer/Toolbar/Move" unique_id=1007862339]
+custom_maximum_size = Vector2(-1, 18)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 10
+text = "^"
+clip_text = true
+
+[node name="Down" type="Button" parent="VBoxContainer/Toolbar/Move" unique_id=1689542402]
+custom_maximum_size = Vector2(-1, 18)
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_font_sizes/font_size = 10
+text = "v"
+clip_text = true
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer" unique_id=1035050794]
+custom_minimum_size = Vector2(0, 194.666)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Items" type="ItemList" parent="VBoxContainer/ScrollContainer" unique_id=845127933]
+custom_minimum_size = Vector2(0, 194.666)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 19
+allow_search = false
+auto_height = true
+item_count = 5
+max_columns = 12
+same_column_width = true
+fixed_column_width = 64
+icon_mode = 0
+fixed_icon_size = Vector2i(64, 64)
+item_0/text = "a"
+item_0/icon = ExtResource("2_11re1")
+item_1/text = "b"
+item_1/icon = ExtResource("2_11re1")
+item_2/text = "c"
+item_2/icon = ExtResource("2_11re1")
+item_3/text = "d"
+item_3/icon = ExtResource("2_11re1")
+item_4/icon = ExtResource("3_cacj5")
+script = ExtResource("4_w5rgh")
+
+[node name="Dragger" type="Panel" parent="VBoxContainer" unique_id=1300173277 node_paths=PackedStringArray("target")]
+custom_minimum_size = Vector2(0, 5)
+layout_mode = 2
+mouse_default_cursor_shape = 6
+theme_override_styles/panel = SubResource("StyleBoxFlat_bx1aq")
+script = ExtResource("5_bx1aq")
+target = NodePath("../ScrollContainer")
+dist = 9
+
+[connection signal="pressed" from="VBoxContainer/Toolbar/EditButton" to="." method="_on_edit_button_pressed"]
+[connection signal="pressed" from="VBoxContainer/Toolbar/Move/Up" to="." method="_on_up_pressed"]
+[connection signal="pressed" from="VBoxContainer/Toolbar/Move/Down" to="." method="_on_down_pressed"]
+[connection signal="item_clicked" from="VBoxContainer/ScrollContainer/Items" to="." method="_on_v_box_container_item_clicked"]
