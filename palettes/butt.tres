@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ScenePalette" format=3 uid="uid://b25d5lxe1lcd4"]
+
+[ext_resource type="Script" uid="uid://lmaek3k2wkuf" path="res://addons/scene_palette/resources/scene_palette_item.gd" id="1_8ybst"]
+[ext_resource type="PackedScene" uid="uid://01nyd0s6pfp8" path="res://Cigs.tscn" id="2_8n3nq"]
+[ext_resource type="Script" uid="uid://duk6jsnhos44t" path="res://addons/scene_palette/resources/scene_palette.gd" id="2_yhbgf"]
+
+[sub_resource type="Resource" id="Resource_0vjn3"]
+script = ExtResource("1_8ybst")
+name = "Cigs"
+scene = ExtResource("2_8n3nq")
+
+[resource]
+script = ExtResource("2_yhbgf")
+name = "r"
+items = Array[ExtResource("1_8ybst")]([SubResource("Resource_0vjn3")])

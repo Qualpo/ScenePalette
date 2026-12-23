@@ -42,8 +42,9 @@ func _drop_data(at_position: Vector2, data: Variant) -> void:
 						i[l].icon = load(f)
 					
 	var final_array :Array[ScenePaletteItem]
-	var lin = GetLinearPos(at_position)
-
+	var lin = clamp(GetLinearPos(at_position),0,panel.palette.items.size()-1)
+	if panel.palette.items.size()==0:
+		final_array.append_array(merge_array)
 	for i in range(panel.palette.items.size()):
 		if i == lin:
 			final_array.append_array(merge_array)

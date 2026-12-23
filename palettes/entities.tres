@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="ScenePalette" format=3 uid="uid://cfs2arve86ngx"]
+
+[ext_resource type="Script" uid="uid://lmaek3k2wkuf" path="res://addons/scene_palette/resources/scene_palette_item.gd" id="1_8il4q"]
+[ext_resource type="Script" uid="uid://duk6jsnhos44t" path="res://addons/scene_palette/resources/scene_palette.gd" id="2_rtpl0"]
+[ext_resource type="Texture2D" uid="uid://ba1r8258ddf4p" path="res://babysprite.png" id="2_t1lkg"]
+[ext_resource type="PackedScene" uid="uid://w24jadwnk4k7" path="res://orphan.tscn" id="3_r3fgq"]
+[ext_resource type="Texture2D" uid="uid://ck8jw1xcoqngf" path="res://orphan_brute.png" id="4_fmkpd"]
+[ext_resource type="PackedScene" uid="uid://dl1w3h5fr8slw" path="res://orphan_brute.tscn" id="5_yhfqw"]
+
+[sub_resource type="Resource" id="Resource_fmkpd"]
+script = ExtResource("1_8il4q")
+name = "Orphan"
+scene = ExtResource("3_r3fgq")
+icon = ExtResource("2_t1lkg")
+
+[sub_resource type="Resource" id="Resource_jxw8w"]
+script = ExtResource("1_8il4q")
+name = "Orphan Brute"
+scene = ExtResource("5_yhfqw")
+icon = ExtResource("4_fmkpd")
+
+[resource]
+script = ExtResource("2_rtpl0")
+name = "Entities"
+items = Array[ExtResource("1_8il4q")]([SubResource("Resource_fmkpd"), SubResource("Resource_jxw8w")])

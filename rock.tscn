@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bllm4u7882nb5"]
+
+[ext_resource type="Texture2D" uid="uid://cplbg5dcdalur" path="res://Rock.png" id="1_o0qsl"]
+
+[node name="Rock" type="Node2D" unique_id=613174025]
+
+[node name="Rock" type="Sprite2D" parent="." unique_id=1978781245]
+texture = ExtResource("1_o0qsl")
+hframes = 3

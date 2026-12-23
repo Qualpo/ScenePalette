@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://01nyd0s6pfp8"]
+
+[ext_resource type="Texture2D" uid="uid://bsvnk8bv2p5xf" path="res://EnemCigs.png" id="1_fpgke"]
+
+[node name="Node2D" type="Node2D" unique_id=332181263]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1253757590]
+texture = ExtResource("1_fpgke")
+hframes = 4
+vframes = 2

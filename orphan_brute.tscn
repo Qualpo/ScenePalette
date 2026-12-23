@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dl1w3h5fr8slw"]
+
+[ext_resource type="Texture2D" uid="uid://ck8jw1xcoqngf" path="res://orphan_brute.png" id="1_ba8s0"]
+
+[node name="OrphanBrute" type="Node2D" unique_id=254399576]
+
+[node name="OrphanBrute" type="Sprite2D" parent="." unique_id=997328020]
+texture = ExtResource("1_ba8s0")

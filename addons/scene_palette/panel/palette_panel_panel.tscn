@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://0eexlnjpyu5m"]
 
 [ext_resource type="Script" uid="uid://c701pspcdfgx7" path="res://addons/scene_palette/panel/palette_panel_panel.gd" id="1_rvqu3"]
-[ext_resource type="Texture2D" uid="uid://d043oj1n4lven" path="res://icon.svg" id="2_11re1"]
 [ext_resource type="Texture2D" uid="uid://dnkf3edhpmbb0" path="res://addons/scene_palette/button/add_button.png" id="3_cacj5"]
 [ext_resource type="Script" uid="uid://bn53pkcpoj125" path="res://addons/scene_palette/panel/items.gd" id="4_w5rgh"]
 [ext_resource type="Script" uid="uid://bvdx8d7ykujhy" path="res://addons/scene_palette/panel/dragger.gd" id="5_bx1aq"]
@@ -71,6 +70,7 @@ layout_mode = 2
 size_flags_vertical = 3
 
 [node name="Items" type="ItemList" parent="VBoxContainer/ScrollContainer" unique_id=845127933]
+texture_filter = 1
 custom_minimum_size = Vector2(0, 194.666)
 layout_mode = 2
 size_flags_horizontal = 3
@@ -84,13 +84,9 @@ fixed_column_width = 64
 icon_mode = 0
 fixed_icon_size = Vector2i(64, 64)
 item_0/text = "a"
-item_0/icon = ExtResource("2_11re1")
 item_1/text = "b"
-item_1/icon = ExtResource("2_11re1")
 item_2/text = "c"
-item_2/icon = ExtResource("2_11re1")
 item_3/text = "d"
-item_3/icon = ExtResource("2_11re1")
 item_4/icon = ExtResource("3_cacj5")
 script = ExtResource("4_w5rgh")
 

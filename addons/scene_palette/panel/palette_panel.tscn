@@ -1,8 +1,6 @@
 [gd_scene format=3 uid="uid://cb7w6dqbbbokk"]
 
 [ext_resource type="Script" uid="uid://k03wmmcvnuqa" path="res://addons/scene_palette/panel/palette_panel.gd" id="1_pdllp"]
-[ext_resource type="Script" uid="uid://duk6jsnhos44t" path="res://addons/scene_palette/resources/scene_palette.gd" id="2_g33bx"]
-[ext_resource type="Resource" uid="uid://dkdr5tt8mmbug" path="res://palettes/Bruva.tres" id="3_jrg4o"]
 
 [node name="PalettePanel" type="TabContainer" unique_id=1219690040]
 custom_minimum_size = Vector2(0, 100)
@@ -14,7 +12,6 @@ grow_vertical = 2
 current_tab = 0
 tab_0/disabled = true
 script = ExtResource("1_pdllp")
-palettes = Array[ExtResource("2_g33bx")]([ExtResource("3_jrg4o")])
 
 [node name="Palettes" type="ScrollContainer" parent="." unique_id=1992006662]
 layout_mode = 2

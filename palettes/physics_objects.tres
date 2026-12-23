@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="ScenePalette" format=3 uid="uid://de3p24lv58sn0"]
+
+[ext_resource type="Script" uid="uid://lmaek3k2wkuf" path="res://addons/scene_palette/resources/scene_palette_item.gd" id="1_8vtst"]
+[ext_resource type="Texture2D" uid="uid://uyrjevyhpyr3" path="res://BaseBall.png" id="2_3llne"]
+[ext_resource type="Texture2D" uid="uid://dfxhj3htye125" path="res://rock.tres" id="2_i2ls0"]
+[ext_resource type="Script" uid="uid://duk6jsnhos44t" path="res://addons/scene_palette/resources/scene_palette.gd" id="2_pswxe"]
+[ext_resource type="PackedScene" uid="uid://dguhqo2ntxax5" path="res://base_ball.tscn" id="3_ra5j8"]
+[ext_resource type="PackedScene" uid="uid://bllm4u7882nb5" path="res://rock.tscn" id="3_xoiof"]
+[ext_resource type="Texture2D" uid="uid://b4cegq7ofgtnc" path="res://Bottle.png" id="4_jcpye"]
+[ext_resource type="PackedScene" uid="uid://c8kexs0cxj6wr" path="res://bottle.tscn" id="5_386e3"]
+
+[sub_resource type="Resource" id="Resource_fl7sl"]
+script = ExtResource("1_8vtst")
+name = "rock"
+scene = ExtResource("3_xoiof")
+icon = ExtResource("2_i2ls0")
+
+[sub_resource type="Resource" id="Resource_8rqvk"]
+script = ExtResource("1_8vtst")
+name = "bottle"
+scene = ExtResource("5_386e3")
+icon = ExtResource("4_jcpye")
+
+[sub_resource type="Resource" id="Resource_4k6yn"]
+script = ExtResource("1_8vtst")
+name = "Baseball"
+scene = ExtResource("3_ra5j8")
+icon = ExtResource("2_3llne")
+
+[resource]
+script = ExtResource("2_pswxe")
+name = "Physics Objects"
+items = Array[ExtResource("1_8vtst")]([SubResource("Resource_fl7sl"), SubResource("Resource_8rqvk"), SubResource("Resource_4k6yn")])
