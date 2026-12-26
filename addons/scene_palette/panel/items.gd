@@ -24,8 +24,9 @@ func GetLinearPos(pos:Vector2)->int:
 	#margin 1x1
 	pos.x = int(pos.x-1)/67
 	pos.y = int(pos.y-1)/88
-	index = pos.x + pos.y * 12
-	print(index)
+	var columns : int = ((size.x-1)/67)
+	print(columns)
+	index = pos.x + pos.y * columns
 	return index
 	
 func _drop_data(at_position: Vector2, data: Variant) -> void:

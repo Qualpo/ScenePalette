@@ -10,7 +10,7 @@
 script = ExtResource("1_61ny7")
 name = "a"
 scene = ExtResource("2_57lup")
-icon = ExtResource("4_7kie1")
+icon = ExtResource("3_4afqq")
 
 [sub_resource type="Resource" id="Resource_57lup"]
 script = ExtResource("1_61ny7")
@@ -64,7 +64,7 @@ icon = ExtResource("3_4afqq")
 script = ExtResource("1_61ny7")
 name = "i"
 scene = ExtResource("2_57lup")
-icon = ExtResource("3_4afqq")
+icon = ExtResource("4_7kie1")
 
 [sub_resource type="Resource" id="Resource_o4vc4"]
 script = ExtResource("1_61ny7")
@@ -124,7 +124,7 @@ icon = ExtResource("3_4afqq")
 script = ExtResource("1_61ny7")
 name = "n"
 scene = ExtResource("2_57lup")
-icon = ExtResource("3_4afqq")
+icon = ExtResource("4_7kie1")
 
 [sub_resource type="Resource" id="Resource_mcesk"]
 script = ExtResource("1_61ny7")
