@@ -24,8 +24,19 @@ func GetLinearPos(pos:Vector2)->int:
 	#margin 1x1
 	pos.x = int(pos.x-1)/67
 	pos.y = int(pos.y-1)/88
-	var columns : int = ((size.x-1)/67)
+	var columns : int = ((size.x-14)/67)
 	print(columns)
+	index = pos.x + pos.y * columns
+	return index
+func GetLinearPosOffset(pos:Vector2)->int:
+	print(pos)
+	var index : int
+	#size 66x87
+	#margin 1x1
+	pos.x = int(pos.x+33)/67
+	pos.y = int(pos.y-1)/88
+	var columns : int = ((size.x-14)/67)
+
 	index = pos.x + pos.y * columns
 	return index
 	
@@ -47,7 +58,7 @@ func _drop_data(at_position: Vector2, data: Variant) -> void:
 						i[l].icon = load(f)
 					
 	var final_array :Array[ScenePaletteItem]
-	var lin = clamp(GetLinearPos(at_position),0,panel.palette.items.size()-1)
+	var lin = clamp(GetLinearPosOffset(at_position),0,panel.palette.items.size()-1)
 	if panel.palette.items.size()==0:
 		final_array.append_array(merge_array)
 	for i in range(panel.palette.items.size()):
