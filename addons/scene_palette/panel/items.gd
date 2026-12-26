@@ -18,10 +18,14 @@ func _can_drop_data(at_position: Vector2, data: Variant) -> bool:
 
 	return false
 func GetLinearPos(pos:Vector2)->int:
+	print(pos)
 	var index : int
-	pos.x = int(pos.x)/64
-	pos.y = int(pos.y)/64
+	#size 66x87
+	#margin 1x1
+	pos.x = int(pos.x-1)/67
+	pos.y = int(pos.y-1)/88
 	index = pos.x + pos.y * 12
+	print(index)
 	return index
 	
 func _drop_data(at_position: Vector2, data: Variant) -> void:

@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://dnljldgh26c62"]
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_s3ecj"]
+size = Vector2(16, 16)
+
+[node name="Test" type="Node2D" unique_id=1798920354]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=779753988]
+texture_filter = 1
+texture_repeat = 2
+texture = SubResource("PlaceholderTexture2D_s3ecj")

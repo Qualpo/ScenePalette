@@ -1,0 +1,162 @@
+[gd_resource type="Resource" script_class="ScenePalette" format=3 uid="uid://cmdrqkgl7aut3"]
+
+[ext_resource type="Script" uid="uid://lmaek3k2wkuf" path="res://addons/scene_palette/resources/scene_palette_item.gd" id="1_61ny7"]
+[ext_resource type="PackedScene" uid="uid://dnljldgh26c62" path="res://addons/scene_palette/example/Test.tscn" id="2_57lup"]
+[ext_resource type="Script" uid="uid://duk6jsnhos44t" path="res://addons/scene_palette/resources/scene_palette.gd" id="2_sg8yy"]
+[ext_resource type="Texture2D" uid="uid://dnkf3edhpmbb0" path="res://addons/scene_palette/button/add_button.png" id="3_4afqq"]
+[ext_resource type="Texture2D" uid="uid://c2rr2fnhrj8xs" path="res://addons/scene_palette/button/palette.svg" id="4_7kie1"]
+
+[sub_resource type="Resource" id="Resource_sg8yy"]
+script = ExtResource("1_61ny7")
+name = "a"
+scene = ExtResource("2_57lup")
+icon = ExtResource("4_7kie1")
+
+[sub_resource type="Resource" id="Resource_57lup"]
+script = ExtResource("1_61ny7")
+name = "b"
+scene = ExtResource("2_57lup")
+icon = ExtResource("3_4afqq")
+
+[sub_resource type="Resource" id="Resource_mytm6"]
+script = ExtResource("1_61ny7")
+name = "c"
+scene = ExtResource("2_57lup")
+icon = ExtResource("3_4afqq")
+
+[sub_resource type="Resource" id="Resource_wsna5"]
+script = ExtResource("1_61ny7")
+name = "d"
+scene = ExtResource("2_57lup")
+icon = ExtResource("3_4afqq")
+
+[sub_resource type="Resource" id="Resource_sri71"]
+script = ExtResource("1_61ny7")
+name = "Test"
+scene = ExtResource("2_57lup")
+icon = ExtResource("4_7kie1")
+
+[sub_resource type="Resource" id="Resource_be4bg"]
+script = ExtResource("1_61ny7")
+name = "e"
+scene = ExtResource("2_57lup")
+icon = ExtResource("4_7kie1")
+
+[sub_resource type="Resource" id="Resource_ssjy3"]
+script = ExtResource("1_61ny7")
+name = "f"
+scene = ExtResource("2_57lup")
+icon = ExtResource("3_4afqq")
+
+[sub_resource type="Resource" id="Resource_d8180"]
+script = ExtResource("1_61ny7")
+name = "de"
+scene = ExtResource("2_57lup")
+icon = ExtResource("3_4afqq")
+
+[sub_resource type="Resource" id="Resource_7kie1"]
+script = ExtResource("1_61ny7")
+name = "duh"
+scene = ExtResource("2_57lup")
+icon = ExtResource("3_4afqq")
+
+[sub_resource type="Resource" id="Resource_64yry"]
+script = ExtResource("1_61ny7")
+name = "i"
+scene = ExtResource("2_57lup")
+icon = ExtResource("3_4afqq")
+
+[sub_resource type="Resource" id="Resource_o4vc4"]
+script = ExtResource("1_61ny7")
+name = "Test"
+scene = ExtResource("2_57lup")
+icon = ExtResource("4_7kie1")
+
+[sub_resource type="Resource" id="Resource_u28im"]
+script = ExtResource("1_61ny7")
+name = "j"
+scene = ExtResource("2_57lup")
+icon = ExtResource("3_4afqq")
+
+[sub_resource type="Resource" id="Resource_dto46"]
+script = ExtResource("1_61ny7")
+name = "Test"
+scene = ExtResource("2_57lup")
+icon = ExtResource("4_7kie1")
+
+[sub_resource type="Resource" id="Resource_t0mhv"]
+script = ExtResource("1_61ny7")
+name = "Test"
+scene = ExtResource("2_57lup")
+icon = ExtResource("4_7kie1")
+
+[sub_resource type="Resource" id="Resource_a5xas"]
+script = ExtResource("1_61ny7")
+name = "Test"
+scene = ExtResource("2_57lup")
+icon = ExtResource("3_4afqq")
+
+[sub_resource type="Resource" id="Resource_fsepp"]
+script = ExtResource("1_61ny7")
+name = "k"
+scene = ExtResource("2_57lup")
+icon = ExtResource("4_7kie1")
+
+[sub_resource type="Resource" id="Resource_2hyj6"]
+script = ExtResource("1_61ny7")
+name = "Test"
+scene = ExtResource("2_57lup")
+icon = ExtResource("4_7kie1")
+
+[sub_resource type="Resource" id="Resource_liv3u"]
+script = ExtResource("1_61ny7")
+name = "l"
+scene = ExtResource("2_57lup")
+icon = ExtResource("4_7kie1")
+
+[sub_resource type="Resource" id="Resource_s6et3"]
+script = ExtResource("1_61ny7")
+name = "m"
+scene = ExtResource("2_57lup")
+icon = ExtResource("3_4afqq")
+
+[sub_resource type="Resource" id="Resource_iq26s"]
+script = ExtResource("1_61ny7")
+name = "n"
+scene = ExtResource("2_57lup")
+icon = ExtResource("3_4afqq")
+
+[sub_resource type="Resource" id="Resource_mcesk"]
+script = ExtResource("1_61ny7")
+name = "Test"
+scene = ExtResource("2_57lup")
+icon = ExtResource("3_4afqq")
+
+[sub_resource type="Resource" id="Resource_gmfey"]
+script = ExtResource("1_61ny7")
+name = "o"
+scene = ExtResource("2_57lup")
+icon = ExtResource("3_4afqq")
+
+[sub_resource type="Resource" id="Resource_bgeh4"]
+script = ExtResource("1_61ny7")
+name = "p"
+scene = ExtResource("2_57lup")
+icon = ExtResource("3_4afqq")
+
+[sub_resource type="Resource" id="Resource_26hof"]
+script = ExtResource("1_61ny7")
+name = "Test"
+scene = ExtResource("2_57lup")
+icon = ExtResource("4_7kie1")
+
+[sub_resource type="Resource" id="Resource_4afqq"]
+script = ExtResource("1_61ny7")
+name = "q"
+scene = ExtResource("2_57lup")
+icon = ExtResource("3_4afqq")
+
+[resource]
+script = ExtResource("2_sg8yy")
+name = "Test"
+items = Array[ExtResource("1_61ny7")]([SubResource("Resource_sg8yy"), SubResource("Resource_57lup"), SubResource("Resource_mytm6"), SubResource("Resource_wsna5"), SubResource("Resource_sri71"), SubResource("Resource_be4bg"), SubResource("Resource_ssjy3"), SubResource("Resource_d8180"), SubResource("Resource_7kie1"), SubResource("Resource_64yry"), SubResource("Resource_o4vc4"), SubResource("Resource_u28im"), SubResource("Resource_dto46"), SubResource("Resource_t0mhv"), SubResource("Resource_a5xas"), SubResource("Resource_fsepp"), SubResource("Resource_2hyj6"), SubResource("Resource_liv3u"), SubResource("Resource_s6et3"), SubResource("Resource_iq26s"), SubResource("Resource_mcesk"), SubResource("Resource_gmfey"), SubResource("Resource_bgeh4"), SubResource("Resource_26hof"), SubResource("Resource_4afqq")])
